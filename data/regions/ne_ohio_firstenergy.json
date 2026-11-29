@@ -384,7 +384,7 @@
     "supplier": "NextEra Energy Services Ohio",
     "termStart": "2026-06-01",
     "termEnd": null,
-    "status": "pain_coming",
+    "status": "pain_hit",
     "confidence": "high",
     "takeaway": "Massillon's new-resident page, opened October 22, 2026, lists electric aggregation as NOPEC for Ohio Edison accounts and prints 8.929¢ variable after December 2025, 8.500¢ for 12 months, and 9.000¢ for 24 months, dated May 2025. It does not state a September 2026 price. The community map lists electric since 2025, and the annual report's electric list includes Massillon. The zone file still has 10.399¢ from June 2026, prior 8.999¢. The missing fact is a 2026 price notice.",
     "hook": "Massillon's new-resident page still prints May 2025 NOPEC prices, including 8.929¢ variable after December 2025. The file still has 10.399¢ from June 2026. A 2026 price notice is the missing fact.",

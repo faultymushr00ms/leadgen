@@ -169,7 +169,7 @@
     "takeaway": "N Ohio REC serving 9,100+ accounts in Ashland, Erie, Huron, Lorain, Richland, Sandusky counties. Cannot sell competitive electric — but gas supply may apply in Columbia Gas territory.",
     "hook": "Are you on Firelands Electric or Ohio Edison out there?",
     "futureUse": "municipal_blacklist",
-    "notes": "995 miles of distribution lines. Serves rural portions of Ashland, Erie, Huron, Lorain, Richland, Sandusky counties. HQ: Norwalk, OH.",
+    "notes": "995 miles of distribution lines. Serves rural portions of Ashland, Erie, Huron, Lorain, Richland, Sandusky counties. HQ: New London, OH.",
     "lastVerified": "2026-05-29",
     "sourceUrl": "https://firelandsec.com/",
     "utilityParent": "Buckeye Power",
@@ -177,7 +177,7 @@
   },
   {
     "name": "The Frontier Power Company",
-    "region": "Toledo / NW Ohio",
+    "region": "Central Ohio",
     "utility": "The Frontier Power Company (REC)",
     "aggregationStatus": "electric_cooperative",
     "currentRate": null,
@@ -191,10 +191,10 @@
     "takeaway": "Small NW Ohio cooperative serving Wood, Sandusky, Hancock county rural pockets. Toledo Edison territory overlaps here — verify from bill.",
     "hook": "Is this address on Frontier Power or Toledo Edison?",
     "futureUse": "address_check",
-    "notes": "Small REC in Wood/Sandusky/Hancock rural areas. HQ: Weston, OH area. Address verification especially important in this region.",
+    "notes": "HQ: Coshocton, OH. Serves rural Coshocton, southern Tuscarawas, and surrounding counties. Address verification is important where co-op lines meet AEP Ohio territory.",
     "lastVerified": "2026-05-29",
     "sourceUrl": "https://ohioec.org/",
-    "utilityParent": null,
+    "utilityParent": "Buckeye Power",
     "utilityConfidence": "medium"
   },
   {
@@ -279,7 +279,7 @@
     "takeaway": "Lorain-Medina Rural Electric is a Buckeye Power cooperative. These accounts are outside retail choice, including where the lines cross NOPEC cities.",
     "hook": "LMRE accounts are a cooperative. They are not on NOPEC and not open to retail supply.",
     "futureUse": "address_check",
-    "notes": "Shares management federation with North Central Electric. Serves Lorain, Medina, Ashland, Wayne county rural portions. HQ: Oberlin area. NOPEC does NOT cover LMRE customers.",
+    "notes": "Shares management federation with North Central Electric. Serves Lorain, Medina, Ashland, Wayne county rural portions. HQ: Spencer, OH area (older listings give Wellington). NOPEC does NOT cover LMRE customers.",
     "lastVerified": "2026-05-29",
     "sourceUrl": "https://www.lmre.org/",
     "utilityParent": "Buckeye Power",
@@ -392,7 +392,7 @@
     "notes": "HQ: Lancaster, OH. Serves central-southern Ohio rural counties. AEP Ohio is the dominant IOU neighbor.",
     "lastVerified": "2026-05-29",
     "sourceUrl": "https://ohioec.org/",
-    "utilityParent": null,
+    "utilityParent": "Buckeye Power",
     "utilityConfidence": "medium"
   },
   {
@@ -411,7 +411,7 @@
     "takeaway": "NW Ohio REC in Defiance, Williams, Fulton, Henry county rural areas. Toledo Edison territory borders this co-op. Cannot sell competitive electric.",
     "hook": "Is your electric through Tri-County Electric or Toledo Edison?",
     "futureUse": "municipal_blacklist",
-    "notes": "HQ: Defiance, OH. Serves Defiance, Williams, Fulton, Henry county rural portions. Explicitly confirms: co-op members are NOT affected by township aggregation ballots.",
+    "notes": "HQ: Malinta, OH. Serves Defiance, Williams, Fulton, Henry county rural portions. Explicitly confirms: co-op members are NOT affected by township aggregation ballots.",
     "lastVerified": "2026-05-29",
     "sourceUrl": "https://www.tricountyelectriccoop.coop/",
     "utilityParent": "Buckeye Power",
@@ -462,28 +462,6 @@
     "utilityConfidence": "high"
   },
   {
-    "name": "Ohio Valley Electric Cooperative",
-    "region": "Southern Ohio",
-    "utility": "Ohio Valley Electric Cooperative",
-    "aggregationStatus": "electric_cooperative",
-    "currentRate": null,
-    "previousRate": null,
-    "rateChange": null,
-    "supplier": "Buckeye Power Inc.",
-    "termStart": null,
-    "termEnd": null,
-    "status": "stable",
-    "confidence": "medium",
-    "takeaway": "SE/S Ohio REC serving Jackson, Gallia, Vinton, Ross, Pike, Scioto county rural areas. Cannot sell competitive electric.",
-    "hook": "Is your electric through the co-op or AEP out here?",
-    "futureUse": "municipal_blacklist",
-    "notes": "Note: distinct from Ohio Valley Electric Corporation (OVEC), which is a wholesale generator. HQ: Jackson, OH area.",
-    "lastVerified": "2026-05-29",
-    "sourceUrl": "https://ohioec.org/",
-    "utilityParent": "Buckeye Power",
-    "utilityConfidence": "high"
-  },
-  {
     "name": "Midwest Energy & Communications",
     "region": "Toledo / NW Ohio",
     "utility": "Midwest Energy & Communications (Michigan REC)",
@@ -502,7 +480,7 @@
     "notes": "HQ: Cassopolis, MI. The only non-Ohio based co-op in the Buckeye Power family. Serves select border areas in NW Ohio near Michigan line.",
     "lastVerified": "2026-05-29",
     "sourceUrl": "https://ohioec.org/",
-    "utilityParent": null,
+    "utilityParent": "Buckeye Power",
     "utilityConfidence": "high"
   },
   {

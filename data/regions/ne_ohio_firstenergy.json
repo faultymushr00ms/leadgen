@@ -362,7 +362,7 @@
     "supplier": "NextEra Energy Services Ohio",
     "termStart": "2026-01-01",
     "termEnd": null,
-    "status": "pain_coming",
+    "status": "pain_hit",
     "confidence": "high",
     "takeaway": "North Canton's electric aggregation page, opened October 22, 2026, says the program is supplied through NOPEC, with no early termination fee, and that the program rate is 10.499¢/kWh for the September 2026 through June 2027 meter reads. The same page says Ohio Power Company, formerly AEP Ohio, handles outages and infrastructure. NOPEC's AEP standard price is 10.499¢ variable for that same window. The zone file still has 10.399¢ and Ohio Edison, with the January through May 2026 city rate of 9.399¢ kept as the prior. The missing fact is a third publisher of 10.499¢ or of AEP as the distributor.",
     "hook": "North Canton's city page posts 10.499¢ for September 2026 through June 2027 and names Ohio Power, formerly AEP. The file still has 10.399¢ and Ohio Edison.",

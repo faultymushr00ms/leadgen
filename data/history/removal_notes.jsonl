@@ -407,3 +407,7 @@
 {"zone": "Cleveland", "field": "supplier", "note": "removed incorrect value", "date": "2026-10-22", "reason": "supplier name contradicted by the city and SOPEC program pages"}
 {"zone": "Canfield", "field": "notes", "note": "removed incorrect value", "date": "2026-10-22", "reason": "township price in the city note contradicted by the township page, the community map, and the annual report"}
 {"zone": "Canfield", "field": "notes", "note": "removed incorrect value", "date": "2026-10-22", "reason": "city electric page opened this date still names an older supplier and an ended term; it does not state the price on the supplier community page"}
+{"zone": "Sharonville", "field": "rateChange", "note": "removed incorrect value", "date": "2026-12-01", "reason": "stored percent contradicted by the zone's own prior and newly selected rates"}
+{"zone": "Washington Township (Wood)", "field": "rateChange", "note": "removed incorrect value", "date": "2026-12-01", "reason": "stored percent contradicted by the zone's own prior and December 2026 rates"}
+{"zone": "Stark County (Unincorporated / Remaining)", "field": "termStart", "note": "removed incorrect value", "date": "2026-12-01", "reason": "unsourced term dates on a record whose takeaway says there is no county-wide program"}
+{"zone": "Stark County (Unincorporated / Remaining)", "field": "termEnd", "note": "removed incorrect value", "date": "2026-12-01", "reason": "unsourced term dates on a record whose takeaway says there is no county-wide program"}

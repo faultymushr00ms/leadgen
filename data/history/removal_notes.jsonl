@@ -407,3 +407,10 @@
 {"zone": "Cleveland", "field": "supplier", "note": "removed incorrect value", "date": "2026-10-22", "reason": "supplier name contradicted by the city and SOPEC program pages"}
 {"zone": "Canfield", "field": "notes", "note": "removed incorrect value", "date": "2026-10-22", "reason": "township price in the city note contradicted by the township page, the community map, and the annual report"}
 {"zone": "Canfield", "field": "notes", "note": "removed incorrect value", "date": "2026-10-22", "reason": "city electric page opened this date still names an older supplier and an ended term; it does not state the price on the supplier community page"}
+{"zone": "Ohio Valley Electric Cooperative", "field": "zone", "note": "removed incorrect value", "date": "2026-12-02", "reason": "no retail cooperative by this name is on the Ohio electric cooperative roster; the name matches a generation corporation, not a co-op"}
+{"zone": "The Frontier Power Company", "field": "notes", "note": "removed incorrect value", "date": "2026-12-02", "reason": "headquarters and service counties contradicted by the cooperative listings, which place it in Coshocton"}
+{"zone": "The Frontier Power Company", "field": "takeaway", "note": "removed incorrect value", "date": "2026-12-02", "reason": "service counties contradicted by the cooperative listings"}
+{"zone": "The Frontier Power Company", "field": "region", "note": "removed incorrect value", "date": "2026-12-02", "reason": "region contradicted by the cooperative headquarters location"}
+{"zone": "Ohio Electric Co-ops — 2 Unconfirmed", "field": "takeaway", "note": "removed incorrect value", "date": "2026-12-02", "reason": "identified-count statement contradicted by the file contents after roster corrections"}
+{"zone": "Sharonville", "field": "rateChange", "note": "removed incorrect value", "date": "2026-12-02", "reason": "percentage contradicted by the stored prior and the WGL price in the record"}
+{"zone": "Washington Township (Wood)", "field": "rateChange", "note": "removed incorrect value", "date": "2026-12-02", "reason": "percentage belongs to the NOAC term, not to this zone, which has no current rate on file"}

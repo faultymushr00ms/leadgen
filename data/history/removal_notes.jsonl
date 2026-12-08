@@ -407,3 +407,6 @@
 {"zone": "Cleveland", "field": "supplier", "note": "removed incorrect value", "date": "2026-10-22", "reason": "supplier name contradicted by the city and SOPEC program pages"}
 {"zone": "Canfield", "field": "notes", "note": "removed incorrect value", "date": "2026-10-22", "reason": "township price in the city note contradicted by the township page, the community map, and the annual report"}
 {"zone": "Canfield", "field": "notes", "note": "removed incorrect value", "date": "2026-10-22", "reason": "city electric page opened this date still names an older supplier and an ended term; it does not state the price on the supplier community page"}
+{"zone": "Sharonville", "field": "rateChange", "note": "removed incorrect value", "date": "2026-12-08", "reason": "no current rate stored and the stored change contradicts the selected WGL Energy price in the zone notes"}
+{"zone": "Washington Township (Wood)", "field": "rateChange", "note": "removed incorrect value", "date": "2026-12-08", "reason": "no current rate stored and the stored change contradicts the Wood County Dynegy price in the zone notes"}
+{"zone": "Greene County", "field": "notes", "note": "removed incorrect value", "date": "2026-12-08", "reason": "utility named in the note does not serve Greene County; Toledo Edison territory is NW Ohio only"}

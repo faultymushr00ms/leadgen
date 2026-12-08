@@ -1158,11 +1158,11 @@
     "termEnd": null,
     "status": "stable",
     "confidence": "high",
-    "takeaway": "Lucas (Richland County) is a municipal utility \u2014 exempt from retail electric choice.",
-    "hook": "Do you handle your own electric or is it through the village system?",
+    "takeaway": "Lucas village (Richland County) is a CAPTIVE municipal utility \u2014 the village actively compels all accounts to buy from Lucas Municipal Electric. Do not pitch competitive electric supply. Field-confirmed Dec 2026.",
+    "hook": "Skip electric entirely \u2014 Lucas forces all accounts to buy from the village. Ask about gas instead: Columbia Gas Ohio territory, fully open.",
     "futureUse": "municipal_blacklist",
-    "notes": "Lucas (Richland County). City/village-owned electric utility. Confirmed on PUCO Ohio Municipal Electric Utilities map (AMP Partners, 2020). Exempt from Ohio retail electric choice.",
-    "lastVerified": "2026-11-09",
+    "notes": "Lucas (Richland County). Village-owned electric utility \u2014 FORCED PURCHASE. Village legally compels all accounts to buy from Lucas Municipal Electric; confirmed by Ohio Supreme Court precedent (Lucas v. Lucas Local School District, 1982 \u2014 village sued its own school district to prevent them switching suppliers). Field-confirmed by sales rep Dec 2026. Exempt from Ohio retail electric choice under ORC 4928.01. Confirmed on PUCO Ohio Municipal Electric Utilities map (AMP Partners, 2020). Gas is Columbia Gas of Ohio (NiSource) \u2014 competitive gas supply opportunity remains open.",
+    "lastVerified": "2026-12-08",
     "sourceUrl": "https://puco.ohio.gov/wps/wcm/connect/gov/f46ff16d-bfdc-40fe-b481-28ab89b92b52/Municipal_Electric_Utilities.pdf?MOD=AJPERES"
   },
   {

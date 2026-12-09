@@ -1,0 +1,2 @@
+{"zone": "Carrollton", "field": "region", "note": "removed incorrect value", "date": "2026-12-09", "reason": "Carrollton is the Carroll County seat, not in Stark County"}
+{"zone": "Lucas County Unincorporated", "field": "notes", "note": "removed incorrect value", "date": "2026-12-09", "reason": "aggregation manager claim contradicted by city and NOAC sources, which name that firm only as the NOAC gas supplier"}

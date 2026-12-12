@@ -1,2 +1,6 @@
 {"zone": "Carrollton", "field": "region", "note": "removed incorrect value", "date": "2026-12-09", "reason": "Carrollton is the Carroll County seat, not in Stark County"}
 {"zone": "Lucas County Unincorporated", "field": "notes", "note": "removed incorrect value", "date": "2026-12-09", "reason": "aggregation manager claim contradicted by city and NOAC sources, which name that firm only as the NOAC gas supplier"}
+{"zone": "Dayton", "field": "takeaway", "note": "removed incorrect value", "date": "2026-12-12", "reason": "claim that the program expired with no contract contradicted by the city aggregation page recorded 2026-11-19 and by the record's own notes"}
+{"zone": "Dayton", "field": "hook", "note": "removed incorrect value", "date": "2026-12-12", "reason": "opener repeated the contradicted expiry claim"}
+{"zone": "Stark County (Unincorporated / Remaining)", "field": "currentRate", "note": "removed incorrect value", "date": "2026-12-12", "reason": "unsourced blended average across two utilities, not a rate any account pays"}
+{"zone": "Stark County (Unincorporated / Remaining)", "field": "termStart/termEnd", "note": "removed incorrect value", "date": "2026-12-12", "reason": "unsourced term on a catch-all zone with no supplier; term had ended while status still said pain_coming"}

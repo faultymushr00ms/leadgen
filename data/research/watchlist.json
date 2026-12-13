@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-20",
-  "count": 107,
-  "high": 37,
-  "medium": 70,
+  "generated": "2026-12-13",
+  "count": 106,
+  "high": 85,
+  "medium": 21,
   "watch": [
     {
       "zone": "Akron",
@@ -11,7 +11,7 @@
       "region": "Akron / Canton",
       "utility": "Ohio Edison",
       "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
+      "detail": "Aggregation ended 166d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
       "priority": "HIGH",
       "term_end": "2026-06-30",
       "search_terms": [
@@ -20,7 +20,7 @@
         "Akron Ohio Edison electric",
         "Akron Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -30,7 +30,7 @@
       "region": "Akron / Canton",
       "utility": "Ohio Edison",
       "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
+      "detail": "Aggregation ended 166d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
       "priority": "HIGH",
       "term_end": "2026-06-30",
       "search_terms": [
@@ -39,672 +39,7 @@
         "Green Ohio Edison electric",
         "Green Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Anderson Township",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Anderson Township Ohio electric aggregation",
-        "Anderson Township Ohio electric supplier",
-        "Anderson Township Duke Energy Ohio electric",
-        "Anderson Township Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Fairfield",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Fairfield Ohio electric aggregation",
-        "Fairfield Ohio electric supplier",
-        "Fairfield Duke Energy Ohio electric",
-        "Fairfield Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Loveland",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Loveland Ohio electric aggregation",
-        "Loveland Ohio electric supplier",
-        "Loveland Duke Energy Ohio electric",
-        "Loveland Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Springdale",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 81d ago (2026-08-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-08-31",
-      "search_terms": [
-        "Springdale Ohio electric aggregation",
-        "Springdale Ohio electric supplier",
-        "Springdale Duke Energy Ohio electric",
-        "Springdale Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Colerain Township",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-06-30",
-      "search_terms": [
-        "Colerain Township Ohio electric aggregation",
-        "Colerain Township Ohio electric supplier",
-        "Colerain Township Duke Energy Ohio electric",
-        "Colerain Township Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Delhi Township",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-06-30",
-      "search_terms": [
-        "Delhi Township Ohio electric aggregation",
-        "Delhi Township Ohio electric supplier",
-        "Delhi Township Duke Energy Ohio electric",
-        "Delhi Township Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Forest Park",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Forest Park Ohio electric aggregation",
-        "Forest Park Ohio electric supplier",
-        "Forest Park Duke Energy Ohio electric",
-        "Forest Park Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Silverton",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Silverton Ohio electric aggregation",
-        "Silverton Ohio electric supplier",
-        "Silverton Duke Energy Ohio electric",
-        "Silverton Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Clearcreek Township",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Clearcreek Township Ohio electric aggregation",
-        "Clearcreek Township Ohio electric supplier",
-        "Clearcreek Township Duke Energy Ohio electric",
-        "Clearcreek Township Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Deer Park",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 112d ago (2026-07-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-07-31",
-      "search_terms": [
-        "Deer Park Ohio electric aggregation",
-        "Deer Park Ohio electric supplier",
-        "Deer Park Duke Energy Ohio electric",
-        "Deer Park Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Hamilton Township (Warren Co)",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 112d ago (2026-07-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-07-31",
-      "search_terms": [
-        "Hamilton Township (Warren Co) Ohio electric aggregation",
-        "Hamilton Township (Warren Co) Ohio electric supplier",
-        "Hamilton Township (Warren Co) Duke Energy Ohio electric",
-        "Hamilton Township (Warren Co) Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Liberty Township (Butler Co)",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 112d ago (2026-07-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-07-31",
-      "search_terms": [
-        "Liberty Township (Butler Co) Ohio electric aggregation",
-        "Liberty Township (Butler Co) Ohio electric supplier",
-        "Liberty Township (Butler Co) Duke Energy Ohio electric",
-        "Liberty Township (Butler Co) Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Mariemont",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 81d ago (2026-08-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-08-31",
-      "search_terms": [
-        "Mariemont Ohio electric aggregation",
-        "Mariemont Ohio electric supplier",
-        "Mariemont Duke Energy Ohio electric",
-        "Mariemont Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Waynesville",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-06-30",
-      "search_terms": [
-        "Waynesville Ohio electric aggregation",
-        "Waynesville Ohio electric supplier",
-        "Waynesville Duke Energy Ohio electric",
-        "Waynesville Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Oxford",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-06-30",
-      "search_terms": [
-        "Oxford Ohio electric aggregation",
-        "Oxford Ohio electric supplier",
-        "Oxford Duke Energy Ohio electric",
-        "Oxford Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Harrison",
-      "source_file": "cincinnati_duke_suburbs",
-      "commodity": "electric",
-      "region": "Cincinnati / SW Ohio",
-      "utility": "Duke Energy Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 81d ago (2026-08-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-08-31",
-      "search_terms": [
-        "Harrison Ohio electric aggregation",
-        "Harrison Ohio electric supplier",
-        "Harrison Duke Energy Ohio electric",
-        "Harrison Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Cleveland",
-      "source_file": "cleveland_cuyahoga",
-      "commodity": "electric",
-      "region": "NE Ohio / Cleveland / NOPEC",
-      "utility": "The Illuminating Company",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 112d ago (2026-07-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-07-31",
-      "search_terms": [
-        "Cleveland Ohio electric aggregation",
-        "Cleveland Ohio electric supplier",
-        "Cleveland The Illuminating Company electric",
-        "Cleveland Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Dayton",
-      "source_file": "dayton_sw_ohio",
-      "commodity": "electric",
-      "region": "Dayton / Miami Valley",
-      "utility": "AES Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-06-30",
-      "search_terms": [
-        "Dayton Ohio electric aggregation",
-        "Dayton Ohio electric supplier",
-        "Dayton AES Ohio electric",
-        "Dayton Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Riverside",
-      "source_file": "dayton_sw_ohio",
-      "commodity": "electric",
-      "region": "Dayton / Miami Valley",
-      "utility": "AES Ohio",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-06-30",
-      "search_terms": [
-        "Riverside Ohio electric aggregation",
-        "Riverside Ohio electric supplier",
-        "Riverside AES Ohio electric",
-        "Riverside Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Canfield",
-      "source_file": "ne_ohio_firstenergy",
-      "commodity": "electric",
-      "region": "NE Ohio / Cleveland / NOPEC",
-      "utility": "Ohio Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Canfield Ohio electric aggregation",
-        "Canfield Ohio electric supplier",
-        "Canfield Ohio Edison electric",
-        "Canfield Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Jackson Township (Stark)",
-      "source_file": "ne_ohio_firstenergy",
-      "commodity": "electric",
-      "region": "NE Ohio / Cleveland / NOPEC",
-      "utility": "Ohio Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 111d ago (2026-08-01), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-08-01",
-      "search_terms": [
-        "Jackson Township (Stark) Ohio electric aggregation",
-        "Jackson Township (Stark) Ohio electric supplier",
-        "Jackson Township (Stark) Ohio Edison electric",
-        "Jackson Township (Stark) Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Poland Township",
-      "source_file": "remaining_ohio_markets",
-      "commodity": "electric",
-      "region": "Other Ohio Markets",
-      "utility": "Ohio Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Poland Township Ohio electric aggregation",
-        "Poland Township Ohio electric supplier",
-        "Poland Township Ohio Edison electric",
-        "Poland Township Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Toledo",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Toledo Ohio electric aggregation",
-        "Toledo Ohio electric supplier",
-        "Toledo Toledo Edison electric",
-        "Toledo Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Perrysburg",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Perrysburg Ohio electric aggregation",
-        "Perrysburg Ohio electric supplier",
-        "Perrysburg Toledo Edison electric",
-        "Perrysburg Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Maumee",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Maumee Ohio electric aggregation",
-        "Maumee Ohio electric supplier",
-        "Maumee Toledo Edison electric",
-        "Maumee Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Sylvania",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Sylvania Ohio electric aggregation",
-        "Sylvania Ohio electric supplier",
-        "Sylvania Toledo Edison electric",
-        "Sylvania Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Oregon",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Oregon Ohio electric aggregation",
-        "Oregon Ohio electric supplier",
-        "Oregon Toledo Edison electric",
-        "Oregon Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Rossford",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Rossford Ohio electric aggregation",
-        "Rossford Ohio electric supplier",
-        "Rossford Toledo Edison electric",
-        "Rossford Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Northwood",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Northwood Ohio electric aggregation",
-        "Northwood Ohio electric supplier",
-        "Northwood Toledo Edison electric",
-        "Northwood Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Waterville",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Waterville Ohio electric aggregation",
-        "Waterville Ohio electric supplier",
-        "Waterville Toledo Edison electric",
-        "Waterville Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Whitehouse",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Whitehouse Ohio electric aggregation",
-        "Whitehouse Ohio electric supplier",
-        "Whitehouse Toledo Edison electric",
-        "Whitehouse Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Holland",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Holland Ohio electric aggregation",
-        "Holland Ohio electric supplier",
-        "Holland Toledo Edison electric",
-        "Holland Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Jerusalem Township",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Jerusalem Township Ohio electric aggregation",
-        "Jerusalem Township Ohio electric supplier",
-        "Jerusalem Township Toledo Edison electric",
-        "Jerusalem Township Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Washington Township (Wood)",
-      "source_file": "toledo_lucas_noac",
-      "commodity": "electric",
-      "region": "Greater Toledo",
-      "utility": "Toledo Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 173d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-05-31",
-      "search_terms": [
-        "Washington Township (Wood) Ohio electric aggregation",
-        "Washington Township (Wood) Ohio electric supplier",
-        "Washington Township (Wood) Toledo Edison electric",
-        "Washington Township (Wood) Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Youngstown",
-      "source_file": "youngstown_warren",
-      "commodity": "electric",
-      "region": "Youngstown / Warren",
-      "utility": "Ohio Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 143d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
-      "priority": "HIGH",
-      "term_end": "2026-06-30",
-      "search_terms": [
-        "Youngstown Ohio electric aggregation",
-        "Youngstown Ohio electric supplier",
-        "Youngstown Ohio Edison electric",
-        "Youngstown Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -714,8 +49,8 @@
       "region": "Akron / Canton",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Kent / Portage County Ohio electric aggregation",
@@ -723,7 +58,216 @@
         "Kent / Portage County Ohio Edison electric",
         "Kent / Portage County Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Springdale",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 104d ago (2026-08-31), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-08-31",
+      "search_terms": [
+        "Springdale Ohio electric aggregation",
+        "Springdale Ohio electric supplier",
+        "Springdale Duke Energy Ohio electric",
+        "Springdale Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Colerain Township",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 166d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-06-30",
+      "search_terms": [
+        "Colerain Township Ohio electric aggregation",
+        "Colerain Township Ohio electric supplier",
+        "Colerain Township Duke Energy Ohio electric",
+        "Colerain Township Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Delhi Township",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 166d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-06-30",
+      "search_terms": [
+        "Delhi Township Ohio electric aggregation",
+        "Delhi Township Ohio electric supplier",
+        "Delhi Township Duke Energy Ohio electric",
+        "Delhi Township Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Deer Park",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 135d ago (2026-07-31), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-07-31",
+      "search_terms": [
+        "Deer Park Ohio electric aggregation",
+        "Deer Park Ohio electric supplier",
+        "Deer Park Duke Energy Ohio electric",
+        "Deer Park Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Hamilton Township (Warren Co)",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 135d ago (2026-07-31), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-07-31",
+      "search_terms": [
+        "Hamilton Township (Warren Co) Ohio electric aggregation",
+        "Hamilton Township (Warren Co) Ohio electric supplier",
+        "Hamilton Township (Warren Co) Duke Energy Ohio electric",
+        "Hamilton Township (Warren Co) Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Liberty Township (Butler Co)",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 135d ago (2026-07-31), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-07-31",
+      "search_terms": [
+        "Liberty Township (Butler Co) Ohio electric aggregation",
+        "Liberty Township (Butler Co) Ohio electric supplier",
+        "Liberty Township (Butler Co) Duke Energy Ohio electric",
+        "Liberty Township (Butler Co) Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Mariemont",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 104d ago (2026-08-31), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-08-31",
+      "search_terms": [
+        "Mariemont Ohio electric aggregation",
+        "Mariemont Ohio electric supplier",
+        "Mariemont Duke Energy Ohio electric",
+        "Mariemont Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Waynesville",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 166d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-06-30",
+      "search_terms": [
+        "Waynesville Ohio electric aggregation",
+        "Waynesville Ohio electric supplier",
+        "Waynesville Duke Energy Ohio electric",
+        "Waynesville Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Oxford",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 166d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-06-30",
+      "search_terms": [
+        "Oxford Ohio electric aggregation",
+        "Oxford Ohio electric supplier",
+        "Oxford Duke Energy Ohio electric",
+        "Oxford Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Harrison",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 104d ago (2026-08-31), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-08-31",
+      "search_terms": [
+        "Harrison Ohio electric aggregation",
+        "Harrison Ohio electric supplier",
+        "Harrison Duke Energy Ohio electric",
+        "Harrison Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Cleveland",
+      "source_file": "cleveland_cuyahoga",
+      "commodity": "electric",
+      "region": "NE Ohio / Cleveland / NOPEC",
+      "utility": "The Illuminating Company",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 135d ago (2026-07-31), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-07-31",
+      "search_terms": [
+        "Cleveland Ohio electric aggregation",
+        "Cleveland Ohio electric supplier",
+        "Cleveland The Illuminating Company electric",
+        "Cleveland Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -733,8 +277,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Parma Ohio electric aggregation",
@@ -742,7 +286,7 @@
         "Parma The Illuminating Company electric",
         "Parma Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -752,8 +296,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Strongsville Ohio electric aggregation",
@@ -761,7 +305,7 @@
         "Strongsville The Illuminating Company electric",
         "Strongsville Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -771,8 +315,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Euclid Ohio electric aggregation",
@@ -780,7 +324,7 @@
         "Euclid The Illuminating Company electric",
         "Euclid Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -790,8 +334,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Solon Ohio electric aggregation",
@@ -799,7 +343,7 @@
         "Solon The Illuminating Company electric",
         "Solon Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -809,8 +353,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "North Royalton Ohio electric aggregation",
@@ -818,7 +362,7 @@
         "North Royalton The Illuminating Company electric",
         "North Royalton Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -828,8 +372,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Berea Ohio electric aggregation",
@@ -837,7 +381,26 @@
         "Berea The Illuminating Company electric",
         "Berea Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Riverside",
+      "source_file": "dayton_sw_ohio",
+      "commodity": "electric",
+      "region": "Dayton / Miami Valley",
+      "utility": "AES Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 166d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-06-30",
+      "search_terms": [
+        "Riverside Ohio electric aggregation",
+        "Riverside Ohio electric supplier",
+        "Riverside AES Ohio electric",
+        "Riverside Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -847,8 +410,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Mentor Ohio electric aggregation",
@@ -856,7 +419,7 @@
         "Mentor Ohio Edison electric",
         "Mentor Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -866,8 +429,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Willoughby Ohio electric aggregation",
@@ -875,7 +438,7 @@
         "Willoughby The Illuminating Company electric",
         "Willoughby Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -885,8 +448,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Eastlake Ohio electric aggregation",
@@ -894,7 +457,7 @@
         "Eastlake Ohio Edison electric",
         "Eastlake Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -904,8 +467,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Wickliffe Ohio electric aggregation",
@@ -913,7 +476,7 @@
         "Wickliffe The Illuminating Company electric",
         "Wickliffe Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -923,8 +486,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Lake County (NOPEC Group) Ohio electric aggregation",
@@ -932,7 +495,7 @@
         "Lake County (NOPEC Group) Ohio Edison electric",
         "Lake County (NOPEC Group) Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -942,8 +505,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Chardon / Geauga County Ohio electric aggregation",
@@ -951,26 +514,7 @@
         "Chardon / Geauga County Ohio Edison electric",
         "Chardon / Geauga County Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
-      "last_checked": null
-    },
-    {
-      "zone": "Girard",
-      "source_file": "ne_ohio_firstenergy",
-      "commodity": "electric",
-      "region": "NE Ohio / Cleveland / NOPEC",
-      "utility": "Ohio Edison",
-      "reason": "DROPPED_NO_SUCCESSOR",
-      "detail": "Aggregation ended 324d ago (2025-12-31), no successor confirmed \u2014 daily watch target",
-      "priority": "MEDIUM",
-      "term_end": "2025-12-31",
-      "search_terms": [
-        "Girard Ohio electric aggregation",
-        "Girard Ohio electric supplier",
-        "Girard Ohio Edison electric",
-        "Girard Ohio electric aggregation program"
-      ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -980,8 +524,8 @@
       "region": "Ashtabula County",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Ashtabula Ohio electric aggregation",
@@ -989,7 +533,7 @@
         "Ashtabula Ohio Edison electric",
         "Ashtabula Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -999,8 +543,8 @@
       "region": "Ashtabula County",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Geneva Ohio electric aggregation",
@@ -1008,7 +552,7 @@
         "Geneva Ohio Edison electric",
         "Geneva Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1018,8 +562,8 @@
       "region": "Ashtabula County",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Conneaut Ohio electric aggregation",
@@ -1027,7 +571,26 @@
         "Conneaut Ohio Edison electric",
         "Conneaut Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Jackson Township (Stark)",
+      "source_file": "ne_ohio_firstenergy",
+      "commodity": "electric",
+      "region": "NE Ohio / Cleveland / NOPEC",
+      "utility": "Ohio Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 134d ago (2026-08-01), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-08-01",
+      "search_terms": [
+        "Jackson Township (Stark) Ohio electric aggregation",
+        "Jackson Township (Stark) Ohio electric supplier",
+        "Jackson Township (Stark) Ohio Edison electric",
+        "Jackson Township (Stark) Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1037,8 +600,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Westlake Ohio electric aggregation",
@@ -1046,7 +609,7 @@
         "Westlake Ohio Edison electric",
         "Westlake Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1056,8 +619,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "North Olmsted Ohio electric aggregation",
@@ -1065,7 +628,7 @@
         "North Olmsted Ohio Edison electric",
         "North Olmsted Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1075,8 +638,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Middleburg Heights Ohio electric aggregation",
@@ -1084,7 +647,7 @@
         "Middleburg Heights Ohio Edison electric",
         "Middleburg Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1094,8 +657,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Brook Park Ohio electric aggregation",
@@ -1103,7 +666,7 @@
         "Brook Park Ohio Edison electric",
         "Brook Park Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1113,8 +676,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Broadview Heights Ohio electric aggregation",
@@ -1122,7 +685,7 @@
         "Broadview Heights Ohio Edison electric",
         "Broadview Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1132,8 +695,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Seven Hills Ohio electric aggregation",
@@ -1141,7 +704,7 @@
         "Seven Hills Ohio Edison electric",
         "Seven Hills Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1151,8 +714,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Garfield Heights Ohio electric aggregation",
@@ -1160,7 +723,7 @@
         "Garfield Heights The Illuminating Company electric",
         "Garfield Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1170,8 +733,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Maple Heights Ohio electric aggregation",
@@ -1179,7 +742,7 @@
         "Maple Heights The Illuminating Company electric",
         "Maple Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1189,8 +752,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Mayfield Heights Ohio electric aggregation",
@@ -1198,7 +761,7 @@
         "Mayfield Heights The Illuminating Company electric",
         "Mayfield Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1208,8 +771,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Highland Heights Ohio electric aggregation",
@@ -1217,7 +780,7 @@
         "Highland Heights The Illuminating Company electric",
         "Highland Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1227,8 +790,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Richmond Heights Ohio electric aggregation",
@@ -1236,7 +799,7 @@
         "Richmond Heights The Illuminating Company electric",
         "Richmond Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1246,8 +809,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Lyndhurst Ohio electric aggregation",
@@ -1255,7 +818,7 @@
         "Lyndhurst The Illuminating Company electric",
         "Lyndhurst Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1265,8 +828,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "South Euclid Ohio electric aggregation",
@@ -1274,7 +837,7 @@
         "South Euclid The Illuminating Company electric",
         "South Euclid Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1284,8 +847,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "University Heights Ohio electric aggregation",
@@ -1293,7 +856,7 @@
         "University Heights The Illuminating Company electric",
         "University Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1303,8 +866,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Cleveland Heights Ohio electric aggregation",
@@ -1312,7 +875,7 @@
         "Cleveland Heights The Illuminating Company electric",
         "Cleveland Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1322,8 +885,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Shaker Heights Ohio electric aggregation",
@@ -1331,7 +894,7 @@
         "Shaker Heights The Illuminating Company electric",
         "Shaker Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1341,8 +904,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Rocky River Ohio electric aggregation",
@@ -1350,7 +913,7 @@
         "Rocky River Ohio Edison electric",
         "Rocky River Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1360,8 +923,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Bay Village Ohio electric aggregation",
@@ -1369,7 +932,7 @@
         "Bay Village Ohio Edison electric",
         "Bay Village Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1379,8 +942,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Fairview Park Ohio electric aggregation",
@@ -1388,7 +951,7 @@
         "Fairview Park Ohio Edison electric",
         "Fairview Park Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1398,8 +961,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Olmsted Falls Ohio electric aggregation",
@@ -1407,7 +970,7 @@
         "Olmsted Falls Ohio Edison electric",
         "Olmsted Falls Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1417,8 +980,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Bedford Heights Ohio electric aggregation",
@@ -1426,7 +989,7 @@
         "Bedford Heights The Illuminating Company electric",
         "Bedford Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1436,8 +999,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Warrensville Heights Ohio electric aggregation",
@@ -1445,7 +1008,7 @@
         "Warrensville Heights The Illuminating Company electric",
         "Warrensville Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1455,8 +1018,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Twinsburg Ohio electric aggregation",
@@ -1464,7 +1027,7 @@
         "Twinsburg Ohio Edison electric",
         "Twinsburg Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1474,8 +1037,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Parma Heights Ohio electric aggregation",
@@ -1483,7 +1046,7 @@
         "Parma Heights The Illuminating Company electric",
         "Parma Heights Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1493,8 +1056,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Beachwood Ohio electric aggregation",
@@ -1502,7 +1065,7 @@
         "Beachwood The Illuminating Company electric",
         "Beachwood Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1512,8 +1075,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Independence Ohio electric aggregation",
@@ -1521,7 +1084,7 @@
         "Independence Ohio Edison electric",
         "Independence Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1531,8 +1094,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Bedford Ohio electric aggregation",
@@ -1540,7 +1103,7 @@
         "Bedford Ohio Edison electric",
         "Bedford Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1550,8 +1113,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Brecksville Ohio electric aggregation",
@@ -1559,7 +1122,7 @@
         "Brecksville Ohio Edison electric",
         "Brecksville Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1569,8 +1132,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Pepper Pike Ohio electric aggregation",
@@ -1578,7 +1141,7 @@
         "Pepper Pike The Illuminating Company electric",
         "Pepper Pike Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1588,8 +1151,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Avon Ohio electric aggregation",
@@ -1597,7 +1160,7 @@
         "Avon Ohio Edison electric",
         "Avon Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1607,8 +1170,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Avon Lake Ohio electric aggregation",
@@ -1616,7 +1179,7 @@
         "Avon Lake Ohio Edison electric",
         "Avon Lake Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1626,8 +1189,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "North Ridgeville Ohio electric aggregation",
@@ -1635,7 +1198,7 @@
         "North Ridgeville The Illuminating Company electric",
         "North Ridgeville Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1645,8 +1208,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Amherst Ohio electric aggregation",
@@ -1654,7 +1217,7 @@
         "Amherst Ohio Edison electric",
         "Amherst Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1664,8 +1227,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Sheffield Lake Ohio electric aggregation",
@@ -1673,7 +1236,7 @@
         "Sheffield Lake Ohio Edison electric",
         "Sheffield Lake Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1683,8 +1246,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Sheffield Village Ohio electric aggregation",
@@ -1692,7 +1255,7 @@
         "Sheffield Village Ohio Edison electric",
         "Sheffield Village Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1702,8 +1265,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Grafton Ohio electric aggregation",
@@ -1711,7 +1274,7 @@
         "Grafton Ohio Edison electric",
         "Grafton Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1721,8 +1284,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Stow Ohio electric aggregation",
@@ -1730,7 +1293,7 @@
         "Stow Ohio Edison electric",
         "Stow Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1740,8 +1303,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Tallmadge Ohio electric aggregation",
@@ -1749,7 +1312,7 @@
         "Tallmadge Ohio Edison electric",
         "Tallmadge Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1759,8 +1322,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Barberton Ohio electric aggregation",
@@ -1768,7 +1331,7 @@
         "Barberton Ohio Edison electric",
         "Barberton Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1778,8 +1341,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Norton Ohio electric aggregation",
@@ -1787,7 +1350,7 @@
         "Norton Ohio Edison electric",
         "Norton Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1797,8 +1360,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Copley Township Ohio electric aggregation",
@@ -1806,7 +1369,7 @@
         "Copley Township Ohio Edison electric",
         "Copley Township Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1816,8 +1379,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Aurora Ohio electric aggregation",
@@ -1825,7 +1388,7 @@
         "Aurora Ohio Edison electric",
         "Aurora Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1835,8 +1398,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Streetsboro Ohio electric aggregation",
@@ -1844,7 +1407,7 @@
         "Streetsboro Ohio Edison electric",
         "Streetsboro Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1854,8 +1417,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Ravenna Ohio electric aggregation",
@@ -1863,7 +1426,7 @@
         "Ravenna Ohio Edison electric",
         "Ravenna Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1873,8 +1436,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Painesville Ohio electric aggregation",
@@ -1882,7 +1445,7 @@
         "Painesville Ohio Edison electric",
         "Painesville Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1892,8 +1455,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "The Illuminating Company",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Willoughby Hills Ohio electric aggregation",
@@ -1901,7 +1464,7 @@
         "Willoughby Hills The Illuminating Company electric",
         "Willoughby Hills Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1911,8 +1474,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Mentor-on-the-Lake Ohio electric aggregation",
@@ -1920,7 +1483,7 @@
         "Mentor-on-the-Lake Ohio Edison electric",
         "Mentor-on-the-Lake Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1930,8 +1493,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Madison Township Ohio electric aggregation",
@@ -1939,7 +1502,7 @@
         "Madison Township Ohio Edison electric",
         "Madison Township Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1949,8 +1512,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Bainbridge Township Ohio electric aggregation",
@@ -1958,7 +1521,7 @@
         "Bainbridge Township Ohio Edison electric",
         "Bainbridge Township Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1968,8 +1531,8 @@
       "region": "NE Ohio / Cleveland / NOPEC",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Newbury Township Ohio electric aggregation",
@@ -1977,7 +1540,7 @@
         "Newbury Township Ohio Edison electric",
         "Newbury Township Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -1987,8 +1550,8 @@
       "region": "Other Ohio Markets",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Brunswick Ohio electric aggregation",
@@ -1996,7 +1559,7 @@
         "Brunswick Ohio Edison electric",
         "Brunswick Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -2006,8 +1569,8 @@
       "region": "Other Ohio Markets",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Elyria Ohio electric aggregation",
@@ -2015,7 +1578,7 @@
         "Elyria Ohio Edison electric",
         "Elyria Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
       "last_checked": null
     },
     {
@@ -2025,8 +1588,8 @@
       "region": "Other Ohio Markets",
       "utility": "Ohio Edison",
       "reason": "APPROACHING_END",
-      "detail": "termEnd=2026-12-31 in 41d \u2014 watch for renewal/new supplier",
-      "priority": "MEDIUM",
+      "detail": "termEnd=2026-12-31 in 18d \u2014 watch for renewal/new supplier",
+      "priority": "HIGH",
       "term_end": "2026-12-31",
       "search_terms": [
         "Lorain (City) Ohio electric aggregation",
@@ -2034,7 +1597,425 @@
         "Lorain (City) Ohio Edison electric",
         "Lorain (City) Ohio electric aggregation program"
       ],
-      "added": "2026-11-20",
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Youngstown",
+      "source_file": "youngstown_warren",
+      "commodity": "electric",
+      "region": "Youngstown / Warren",
+      "utility": "Ohio Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 166d ago (2026-06-30), no successor confirmed \u2014 daily watch target",
+      "priority": "HIGH",
+      "term_end": "2026-06-30",
+      "search_terms": [
+        "Youngstown Ohio electric aggregation",
+        "Youngstown Ohio electric supplier",
+        "Youngstown Ohio Edison electric",
+        "Youngstown Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Anderson Township",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Anderson Township Ohio electric aggregation",
+        "Anderson Township Ohio electric supplier",
+        "Anderson Township Duke Energy Ohio electric",
+        "Anderson Township Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Fairfield",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Fairfield Ohio electric aggregation",
+        "Fairfield Ohio electric supplier",
+        "Fairfield Duke Energy Ohio electric",
+        "Fairfield Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Loveland",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Loveland Ohio electric aggregation",
+        "Loveland Ohio electric supplier",
+        "Loveland Duke Energy Ohio electric",
+        "Loveland Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Forest Park",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Forest Park Ohio electric aggregation",
+        "Forest Park Ohio electric supplier",
+        "Forest Park Duke Energy Ohio electric",
+        "Forest Park Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Silverton",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Silverton Ohio electric aggregation",
+        "Silverton Ohio electric supplier",
+        "Silverton Duke Energy Ohio electric",
+        "Silverton Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Clearcreek Township",
+      "source_file": "cincinnati_duke_suburbs",
+      "commodity": "electric",
+      "region": "Cincinnati / SW Ohio",
+      "utility": "Duke Energy Ohio",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Clearcreek Township Ohio electric aggregation",
+        "Clearcreek Township Ohio electric supplier",
+        "Clearcreek Township Duke Energy Ohio electric",
+        "Clearcreek Township Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Girard",
+      "source_file": "ne_ohio_firstenergy",
+      "commodity": "electric",
+      "region": "NE Ohio / Cleveland / NOPEC",
+      "utility": "Ohio Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 347d ago (2025-12-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2025-12-31",
+      "search_terms": [
+        "Girard Ohio electric aggregation",
+        "Girard Ohio electric supplier",
+        "Girard Ohio Edison electric",
+        "Girard Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Canfield",
+      "source_file": "ne_ohio_firstenergy",
+      "commodity": "electric",
+      "region": "NE Ohio / Cleveland / NOPEC",
+      "utility": "Ohio Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Canfield Ohio electric aggregation",
+        "Canfield Ohio electric supplier",
+        "Canfield Ohio Edison electric",
+        "Canfield Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Poland Township",
+      "source_file": "remaining_ohio_markets",
+      "commodity": "electric",
+      "region": "Other Ohio Markets",
+      "utility": "Ohio Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Poland Township Ohio electric aggregation",
+        "Poland Township Ohio electric supplier",
+        "Poland Township Ohio Edison electric",
+        "Poland Township Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Toledo",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Toledo Ohio electric aggregation",
+        "Toledo Ohio electric supplier",
+        "Toledo Toledo Edison electric",
+        "Toledo Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Perrysburg",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Perrysburg Ohio electric aggregation",
+        "Perrysburg Ohio electric supplier",
+        "Perrysburg Toledo Edison electric",
+        "Perrysburg Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Maumee",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Maumee Ohio electric aggregation",
+        "Maumee Ohio electric supplier",
+        "Maumee Toledo Edison electric",
+        "Maumee Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Sylvania",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Sylvania Ohio electric aggregation",
+        "Sylvania Ohio electric supplier",
+        "Sylvania Toledo Edison electric",
+        "Sylvania Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Oregon",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Oregon Ohio electric aggregation",
+        "Oregon Ohio electric supplier",
+        "Oregon Toledo Edison electric",
+        "Oregon Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Rossford",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Rossford Ohio electric aggregation",
+        "Rossford Ohio electric supplier",
+        "Rossford Toledo Edison electric",
+        "Rossford Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Northwood",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Northwood Ohio electric aggregation",
+        "Northwood Ohio electric supplier",
+        "Northwood Toledo Edison electric",
+        "Northwood Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Waterville",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Waterville Ohio electric aggregation",
+        "Waterville Ohio electric supplier",
+        "Waterville Toledo Edison electric",
+        "Waterville Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Whitehouse",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Whitehouse Ohio electric aggregation",
+        "Whitehouse Ohio electric supplier",
+        "Whitehouse Toledo Edison electric",
+        "Whitehouse Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Holland",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Holland Ohio electric aggregation",
+        "Holland Ohio electric supplier",
+        "Holland Toledo Edison electric",
+        "Holland Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Jerusalem Township",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Jerusalem Township Ohio electric aggregation",
+        "Jerusalem Township Ohio electric supplier",
+        "Jerusalem Township Toledo Edison electric",
+        "Jerusalem Township Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
+      "last_checked": null
+    },
+    {
+      "zone": "Washington Township (Wood)",
+      "source_file": "toledo_lucas_noac",
+      "commodity": "electric",
+      "region": "Greater Toledo",
+      "utility": "Toledo Edison",
+      "reason": "DROPPED_NO_SUCCESSOR",
+      "detail": "Aggregation ended 196d ago (2026-05-31), no successor confirmed \u2014 daily watch target",
+      "priority": "MEDIUM",
+      "term_end": "2026-05-31",
+      "search_terms": [
+        "Washington Township (Wood) Ohio electric aggregation",
+        "Washington Township (Wood) Ohio electric supplier",
+        "Washington Township (Wood) Toledo Edison electric",
+        "Washington Township (Wood) Ohio electric aggregation program"
+      ],
+      "added": "2026-12-13",
       "last_checked": null
     }
   ],

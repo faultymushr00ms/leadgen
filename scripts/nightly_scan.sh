@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # FORGE Nightly Scan — NE Ohio zones
-# Runs run_monitor.py and run_refresh.py --fetch --region ne_ohio
+# Runs run_monitor.py, run_refresh.py --fetch --region ne_ohio, and data_checks.py (all regions)
 # Logs to logs/scan_YYYY-MM-DD.log
 # Non-zero exits are logged as ACTION NEEDED, not crashes.
 # Schedule: launchd at 6:30 AM daily (see ~/Library/LaunchAgents/com.forge.nightlyscan.plist)
@@ -63,7 +63,21 @@ else
     ACTION_NEEDED=1
 fi
 
-# ── Step 3: Write markdown report ─────────────────────────────────────────────
+# ── Step 3: Data checks — all regions ─────────────────────────────────────────
+# Stored rateChange that cannot be recomputed, term dates that have passed,
+# and takeaway/hook wording about months that are over.
+echo ""
+echo "[checks] Running data checks..."
+CHECKS_FILE="$REPORT_DIR/data_checks_${DATE}.md"
+if "$PYTHON" "$PROJECT_DIR/data_checks.py" --out "$CHECKS_FILE" ; then
+    echo "[checks] OK — no issues"
+else
+    EXIT_CODE=$?
+    echo "[checks] ACTION NEEDED (exit $EXIT_CODE) — see $CHECKS_FILE"
+    ACTION_NEEDED=1
+fi
+
+# ── Step 4: Write markdown report ─────────────────────────────────────────────
 echo ""
 echo "[report] Writing $REPORT_FILE..."
 "$PYTHON" - <<PYEOF
@@ -104,6 +118,17 @@ if matches:
                  f"Diffs: {data.get('diffs_found', '?')}")
 else:
     lines.append("## No refresh report found for today")
+
+checks_file = os.path.join("$REPORT_DIR", f"data_checks_{today}.md")
+lines.append("")
+if os.path.exists(checks_file):
+    with open(checks_file) as f:
+        checks = f.read().splitlines()
+    summary = checks[2] if len(checks) > 2 else ""
+    lines.append(f"## Data checks: {summary}")
+    lines.append(f"Details: data/reports/data_checks_{today}.md")
+else:
+    lines.append("## Data checks did not run")
 
 lines.append("")
 lines.append(f"Log: logs/scan_{today}.log")

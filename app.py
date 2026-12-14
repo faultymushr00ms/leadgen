@@ -16,6 +16,7 @@ from flask import Flask, jsonify, render_template, redirect, request, send_file
 
 from forge_config import env_is_configured, pipeline_argv
 import business_default
+import data_checks
 import history_store
 import market_increases
 import merged_research
@@ -193,7 +194,6 @@ def _compute_weekly(zones: list) -> dict:
     rollover_alerts, contract_review, pain_hit, pain_coming = [], [], [], []
     timing_windows, avoid_list, verify_list, unresolved_list = [], [], [], []
     blacklisted = {"municipal_utility", "electric_cooperative"}
-    hot_statuses = {"rollover_dissolved", "rollover", "pain_hit", "pricing_updated", "pain_coming"}
 
     for z in zones:
         agg = z.get("aggregationStatus", "")
@@ -216,15 +216,11 @@ def _compute_weekly(zones: list) -> dict:
             unresolved_list.append(z)
             continue
 
-        term_end_str = z.get("termEnd")
-        term_end_date = None
-        if term_end_str:
-            try:
-                term_end_date = date.fromisoformat(term_end_str)
-            except ValueError:
-                pass
+        # "2026-12" counts as the last day of December, so month-only terms
+        # are no longer skipped.
+        term_end_date = data_checks.parse_term(z.get("termEnd"), end=True)
 
-        expired = term_end_date is not None and term_end_date <= today
+        expired = term_end_date is not None and term_end_date < today
         near_expiry_90 = term_end_date is not None and term_end_date <= cutoff_90
         near_expiry_30 = term_end_date is not None and term_end_date <= cutoff_30
 
@@ -232,8 +228,9 @@ def _compute_weekly(zones: list) -> dict:
             rollover_alerts.append(z)
         elif status == "rollover":
             rollover_alerts.append(z)
-        elif expired and status not in hot_statuses:
-            # termEnd passed but zone not yet manually flagged — surface for review
+        elif expired:
+            # termEnd passed but zone not yet moved to rollover. This includes
+            # pain_coming / pain_hit zones, whose copy describes a term that ended.
             contract_review.append(z)
         elif status == "pain_hit":
             pain_hit.append(z)

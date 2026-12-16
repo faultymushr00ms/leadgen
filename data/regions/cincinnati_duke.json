@@ -73,14 +73,15 @@
     "supplier": "Dynegy Energy Services",
     "termStart": "2026-05-01",
     "termEnd": "2026-11-01",
-    "status": "stable",
+    "status": "verify",
     "confidence": "high",
-    "takeaway": "Slight decrease from 10.73\u00a2 to 10.44\u00a2, but still high Duke-area pricing.",
-    "hook": "Even with a slight decrease, the city program is still in the high 10\u00a2 range.",
+    "takeaway": "Cincinnati's Dynegy fixed rate of 10.44\u00a2 (down from 10.73\u00a2) ran May\u2013November 2026 and has ended. The rate after November 2026 is not yet on file.",
+    "hook": "Cincinnati's city program fixed price ran out in November. Do you know what you're being charged per kWh now?",
     "futureUse": "aggregation",
-    "notes": "Short fixed window before later variable structure.",
+    "notes": "City page: 10.44\u00a2/kWh in effect May 2026 \u2013 November 2026, Dynegy supplier. Post-November pricing structure needs confirmation.",
     "utilityParent": "Duke Energy",
     "utilityConfidence": "high",
-    "lastVerified": "2026-06-01"
+    "lastVerified": "2026-12-16",
+    "sourceUrl": "https://www.cincinnati-oh.gov/oes/buildings-and-energy/aggregation-program"
   }
 ]

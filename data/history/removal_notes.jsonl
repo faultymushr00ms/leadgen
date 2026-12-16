@@ -1,0 +1,6 @@
+{"zone": "Youngstown", "field": "takeaway/hook/notes", "note": "removed incorrect value", "date": "2026-12-16", "reason": "no-renewal and revert-to-utility claims contradicted by the city letter naming Dynegy through June 2028"}
+{"zone": "Dayton", "field": "takeaway/hook", "note": "removed incorrect value", "date": "2026-12-16", "reason": "expired-with-no-contract claim contradicted by SOPEC 2026 Dayton notice running the program through June 2027"}
+{"zone": "Dayton", "field": "rateChange", "note": "removed incorrect value", "date": "2026-12-16", "reason": "percent stored without a sourced current rate to compute it from"}
+{"zone": "Stark County (Unincorporated / Remaining)", "field": "currentRate", "note": "removed incorrect value", "date": "2026-12-16", "reason": "unsourced blended average across two utilities, not a rate any account pays"}
+{"zone": "Stark County (Unincorporated / Remaining)", "field": "termStart/termEnd/status", "note": "removed incorrect value", "date": "2026-12-16", "reason": "unsourced term on a catch-all zone with no supplier; term ended while status said pain_coming"}
+{"zone": "Cincinnati", "field": "status/takeaway", "note": "removed incorrect value", "date": "2026-12-16", "reason": "stable status and present-tense decrease wording after the fixed window ended November 2026"}

@@ -407,3 +407,8 @@
 {"zone": "Cleveland", "field": "supplier", "note": "removed incorrect value", "date": "2026-10-22", "reason": "supplier name contradicted by the city and SOPEC program pages"}
 {"zone": "Canfield", "field": "notes", "note": "removed incorrect value", "date": "2026-10-22", "reason": "township price in the city note contradicted by the township page, the community map, and the annual report"}
 {"zone": "Canfield", "field": "notes", "note": "removed incorrect value", "date": "2026-10-22", "reason": "city electric page opened this date still names an older supplier and an ended term; it does not state the price on the supplier community page"}
+{"zone": "Ohio Valley Electric Cooperative", "field": "record", "note": "removed incorrect value", "date": "2026-12-20", "reason": "no Ohio distribution co-op by this name on the Ohio's Electric Cooperatives roster; those counties are served by other co-ops"}
+{"zone": "The Frontier Power Company", "field": "region", "note": "removed incorrect value", "date": "2026-12-20", "reason": "Frontier Power is headquartered in Coshocton, east-central Ohio, not NW Ohio"}
+{"zone": "The Frontier Power Company", "field": "takeaway", "note": "removed incorrect value", "date": "2026-12-20", "reason": "service area and Toledo Edison overlap contradicted by the co-op's Coshocton location"}
+{"zone": "The Frontier Power Company", "field": "hook", "note": "removed incorrect value", "date": "2026-12-20", "reason": "named the wrong overlapping utility"}
+{"zone": "The Frontier Power Company", "field": "notes", "note": "removed incorrect value", "date": "2026-12-20", "reason": "headquarters and counties contradicted by the co-op's Coshocton location"}
